@@ -2,15 +2,15 @@ import 'package:flutter/material.dart';
 import '../models/task.dart';
 import '../services/task_service.dart';
 
-class _TaskTile extends StatefulWidget {
+class TaskTile extends StatefulWidget {
   final Task task;
   final TaskService service;
-  const _TaskTile({required this.task, required this.service});
+  const TaskTile({required this.task, required this.service});
   @override
-  State<_TaskTile> createState() => _TaskTileState();
+  State<TaskTile> createState() => TaskTileState();
 }
 
-class _TaskTileState extends State<_TaskTile> {
+class TaskTileState extends State<TaskTile> {
   final TextEditingController _subController = TextEditingController();
   bool _expanded = false;
 
